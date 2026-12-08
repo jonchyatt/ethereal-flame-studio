@@ -1,0 +1,467 @@
+/* Caveat, SIL Open Font License, Latin subset, self-hosted. */
+@font-face {
+  font-family: "Caveat";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/fonts/caveat-latin-600.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+.public-site main.ld-main {
+  overflow-x: clip;
+  max-width: 760px !important;
+}
+
+.public-site .ld-book {
+  position: relative;
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 18px 16px 22px 40px;
+  color: #241c14;
+  background:
+    linear-gradient(#e07a7a, #e07a7a) 28px 0 / 2px 100% no-repeat,
+    #f4ecd9;
+  border-radius: 2px 18px 18px 2px;
+  box-shadow: 0 16px 40px #05051055;
+  overflow-wrap: anywhere;
+}
+
+.public-site .ld-book::before {
+  content: "";
+  position: absolute;
+  left: 8px;
+  top: 16px;
+  bottom: 16px;
+  width: 12px;
+  background: radial-gradient(circle, #2a241c 3.5px, transparent 4px) 0 0 / 12px 22px;
+  pointer-events: none;
+}
+
+.public-site .ld-book h1 {
+  font-family: Georgia, "Iowan Old Style", "Times New Roman", serif !important;
+  font-size: clamp(1.7rem, 7vw, 2.35rem) !important;
+  font-weight: 500 !important;
+  line-height: 1.15 !important;
+  letter-spacing: -0.02em;
+  color: #241c14 !important;
+  margin: 0 0 10px !important;
+}
+
+.public-site .ld-book h2 {
+  font-family: Georgia, "Iowan Old Style", serif !important;
+  font-size: 1.2rem !important;
+  font-weight: 600 !important;
+  line-height: 1.3 !important;
+  color: #241c14 !important;
+  margin: 0 0 12px !important;
+}
+
+.public-site .ld-book p {
+  margin: 0 0 10px;
+  color: #241c14;
+}
+
+.public-site .ld-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.public-site .ld-kicker,
+.public-site .ld-file-no,
+.public-site .ld-source,
+.public-site .ld-code {
+  font: 600 12px/1.3 "Segoe UI", sans-serif;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #3f342b;
+  margin: 0;
+}
+
+.public-site .ld-file-no {
+  margin-bottom: 4px;
+}
+
+.public-site .ld-sound,
+.public-site .ld-choice,
+.public-site .ld-next,
+.public-site .ld-quiet {
+  font: 600 16px/1.3 "Segoe UI", sans-serif;
+  min-height: 48px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.public-site .ld-sound {
+  flex: 0 0 auto;
+  min-width: 48px;
+  padding: 10px 12px;
+  color: #241c14;
+  background: transparent;
+  border: 1.5px solid #241c14;
+}
+
+.public-site .ld-lead,
+.public-site .ld-deck {
+  font-size: 1.05rem;
+  line-height: 1.45;
+  margin-bottom: 16px;
+}
+
+.public-site .ld-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 12px 0;
+}
+
+.public-site .ld-split {
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+
+.public-site .ld-split > button {
+  flex: 1 1 180px;
+}
+
+.public-site .ld-choice,
+.public-site .ld-next {
+  width: 100%;
+  padding: 12px 14px;
+  text-align: left;
+  text-decoration: none;
+  box-sizing: border-box;
+}
+
+.public-site .ld-choice {
+  color: #241c14;
+  background: #fffdf8;
+  border: 1.5px solid #241c14;
+}
+
+.public-site .ld-next {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #f4ecd9;
+  background: #241c14;
+  border: 1.5px solid #241c14;
+}
+
+.public-site .ld-book a.ld-next:hover,
+.public-site .ld-book a.ld-next:focus {
+  color: #f4ecd9;
+  background: #3a3126;
+}
+
+.public-site .ld-choice:hover,
+.public-site .ld-sound:hover {
+  background: #fff6d8;
+}
+
+.public-site .ld-quiet {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  margin-top: 4px;
+  padding: 12px 8px;
+  color: #3d3126;
+  background: transparent;
+  border: 0;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.public-site .ld-quiet-copy {
+  margin-top: 8px;
+  font-size: 0.95rem;
+  color: #3f342b;
+}
+
+.public-site .ld-book :focus-visible,
+.public-site .ld-book [data-ld-focus="true"]:focus {
+  outline: 3px solid #1a140e;
+  outline-offset: 3px;
+}
+
+.public-site .ld-dots {
+  display: flex;
+  gap: 8px;
+  margin: 0 0 8px;
+  padding: 0;
+  list-style: none;
+}
+
+.public-site .ld-dots li {
+  width: 10px;
+  height: 10px;
+  border: 1.5px solid #241c14;
+  border-radius: 50%;
+  background: transparent;
+}
+
+.public-site .ld-dots li[data-state="filed"] {
+  background: #241c14;
+}
+
+.public-site .ld-dots li[data-state="now"] {
+  background: #e07a7a;
+}
+
+.public-site .ld-rank {
+  font: 600 14px/1.4 "Segoe UI", sans-serif;
+  letter-spacing: 0.02em;
+  color: #6d3a2a;
+  margin-bottom: 12px;
+}
+
+.public-site .ld-facts {
+  border: 3px solid #1a140e;
+  background: #fffdf8;
+  color: #1a140e;
+  padding: 8px 10px 10px;
+  margin: 0 0 16px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  line-height: 1.35;
+}
+
+.public-site .ld-facts-title {
+  margin: 0 0 4px;
+  padding-bottom: 2px;
+  border-bottom: 8px solid #1a140e;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 22px;
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  color: #1a140e;
+}
+
+.public-site .ld-row {
+  display: grid;
+  grid-template-columns: minmax(8.25rem, 1fr) minmax(0, 1.1fr);
+  gap: 8px 12px;
+  align-items: baseline;
+  margin: 0;
+  padding: 6px 0;
+  border-top: 1px solid #1a140e;
+  font-size: 14px;
+  line-height: 1.35;
+}
+
+.public-site .ld-row-rule {
+  border-bottom: 6px solid #1a140e;
+}
+
+.public-site .ld-row span:first-child,
+.public-site .ld-row span:last-child {
+  min-width: 0;
+}
+
+.public-site .ld-row span:last-child {
+  font-weight: 700;
+  text-align: right;
+}
+
+.public-site .ld-nutrient span:first-child {
+  font-weight: 700;
+}
+
+.public-site .ld-fine {
+  margin: 8px 0 0;
+  font-size: 13px;
+  line-height: 1.4;
+  color: #1a140e;
+}
+
+.public-site .ld-warn {
+  margin-top: 10px;
+  padding: 8px 10px;
+  border: 2px solid #1a140e;
+}
+
+.public-site .ld-warn p {
+  margin: 0 0 4px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 13.5px;
+  line-height: 1.4;
+  color: #1a140e;
+}
+
+.public-site .ld-warn strong {
+  display: block;
+  font-size: 12px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.public-site .ld-note {
+  margin-top: 4px;
+  padding: 12px 12px 14px;
+  background: #fff6d8;
+  border: 1px solid #e2d3a4;
+  border-left-width: 6px;
+  box-shadow: 2px 3px 0 #e4d7b0;
+  animation: ld-note-in 0.35s ease-out;
+}
+
+.public-site .ld-note[data-result="match"] {
+  border-left-color: #2f6b45;
+}
+
+.public-site .ld-note[data-result="miss"] {
+  border-left-color: #8c2f2f;
+}
+
+.public-site .ld-ink,
+.public-site .ld-stamp span {
+  font-family: "Caveat", "Segoe Print", "Comic Sans MS", cursive;
+  font-weight: 600;
+}
+
+.public-site .ld-ink {
+  font-size: 1.7rem;
+  line-height: 1.15;
+  color: #7d2a2a;
+  margin-bottom: 8px;
+}
+
+.public-site .ld-fact {
+  font-family: Georgia, "Iowan Old Style", serif;
+  font-size: 1.02rem;
+  line-height: 1.45;
+}
+
+.public-site .ld-source {
+  margin-top: 8px;
+}
+
+.public-site .ld-stamp {
+  margin: 8px 0 12px;
+  text-align: right;
+  pointer-events: none;
+}
+
+.public-site .ld-stamp span {
+  display: inline-block;
+  padding: 2px 10px 4px;
+  border: 3px solid #7d2a2a;
+  color: #7d2a2a;
+  font-size: 2rem;
+  line-height: 1;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  transform: rotate(-8deg);
+  animation: ld-stamp-in 0.4s ease-out both;
+}
+
+.public-site .ld-stamp-lg {
+  text-align: left;
+  margin: 10px 0 4px;
+}
+
+.public-site .ld-stamp-lg span {
+  font-size: 1.85rem;
+}
+
+.public-site .ld-checks {
+  margin: 8px 0 12px;
+  padding: 0;
+  list-style: none;
+}
+
+.public-site .ld-checks li {
+  margin: 0 0 14px;
+  padding-top: 10px;
+  border-top: 1px solid #d9cbb3;
+}
+
+.public-site .ld-checks p {
+  margin: 0;
+  font-size: 0.98rem;
+  line-height: 1.45;
+}
+
+.public-site .ld-status:empty {
+  margin: 0;
+}
+
+.public-site .ld-ad {
+  margin: 8px 0 12px;
+  padding: 10px 12px;
+  background: #fffdf8;
+  border: 1.5px solid #241c14;
+}
+
+.public-site .ld-ad p,
+.public-site .ld-fda {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+
+.public-site .ld-fda {
+  margin-top: 12px;
+}
+
+.public-site .ld-code {
+  margin-top: 8px;
+  text-align: center;
+}
+
+.public-site .ld-ext {
+  font-weight: 500;
+  font-size: 0.85rem;
+}
+
+.public-site .ld-ext::before {
+  content: "·";
+  margin: 0 0.45em;
+}
+
+.public-site .ld-clip {
+  position: absolute;
+  top: 72px;
+  right: 16px;
+  width: 18px;
+  height: 42px;
+  margin: 0;
+  border: 3px solid #8a8f98;
+  border-radius: 8px;
+  transform: rotate(18deg);
+  pointer-events: none;
+}
+
+@keyframes ld-note-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes ld-stamp-in {
+  0% {
+    opacity: 0;
+    transform: rotate(-18deg) scale(1.4);
+  }
+  100% {
+    opacity: 1;
+    transform: rotate(-8deg) scale(1);
+  }
+}
+
+@media (min-width: 768px) {
+  .public-site .ld-book {
+    padding: 28px 28px 32px 52px;
+  }
+}
