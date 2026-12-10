@@ -24,6 +24,9 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" suppressHydrationWarning>
+      <head>
+        <meta name="impact-site-verification" {...{ value: "c745bfdf-3b96-4797-ab43-1f3c1fedf803" }} />
+      </head>
       <body style={{ margin: 0, padding: 0, width: '100%', height: '100%' }} suppressHydrationWarning>
         <PublicShell>{children}</PublicShell>
       </body>
